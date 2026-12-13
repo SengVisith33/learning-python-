@@ -3,15 +3,12 @@ if score >= 90:
     print("A")
 elif score >= 80:
     print("B")
-
 elif score >= 70:
-    print("C")
-
+    print("c")
 elif score >= 60:
-    print ("D")
-
+    print("D")
 elif score >= 50:
-    print ("E")
+    print("E") 
 
-else:
+else :
     print("F")
