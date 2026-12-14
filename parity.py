@@ -1,9 +1,10 @@
 def main():
-    x = int(input("what is x?"))
-    if is_even(x):
+    x = int(input("what is x? "))
+    if even_is(x):
         print("Even")
     else:
         print("Odd")
-def is_even(n):
-    return ( n % 2 == 0)
+def even_is(n):
+    return n % 2 == 0
+
 main()
