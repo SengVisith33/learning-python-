@@ -10,9 +10,13 @@ def main():
     elif hours >= 18 and hours <= 19:
         print("dinner time")
 
+    else:
+        print("Not eating yet")
+    
 def convert(time):
     hours, minutes = time.split(":")
     hours = int(hours)
     minutes = int(minutes)
     return hours + minutes /60
+
 main()
