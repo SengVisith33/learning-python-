@@ -1,8 +1,8 @@
-students = {
-    "Hermione": "Gryffindor", 
-    "Harry": "Gryffindor", 
-    "Ron": "Gryffindor",
-    "Draco": "Slytherin",
-}
+students = [
+        {"name": "Visith", "house": "BattamBong", "age": "18"},
+        {"name": "visal", "house": "Stung Treng", "age": "18"},  
+        {"name": "Ratana", "house": "Battambong", "age": "17"}
+
+]
 for student in students:
-    print(student, students[student], sep=", ")
+    print(student["name"], student["house"], student["age"], sep=", ")
