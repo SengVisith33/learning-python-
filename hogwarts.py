@@ -1,4 +1,10 @@
-students = ["Hermione", "harry", "Ron"]
-
-for i in range(len(students)):
-    print(i + 1 ,students[i])
+students = {
+    "Hermione": "Gryffinndor", 
+    "Harry": "Gryffinndor", 
+    "Ron": "Gryffindor",
+    "Draco": "Slytherin",
+}
+print(students["Hermione"])
+print(students["Harry"])
+print(students["Ron"])
+print(students["Draco"])

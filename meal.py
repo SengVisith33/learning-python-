@@ -18,5 +18,8 @@ def convert(time):
     hours = int(hours)
     minutes = int(minutes)
     return hours + minutes /60
-
+#or you could do that too 
+def convert(time):
+    parts = time.split(":")
+    return int(parts[0]) + int(parts[1]) /60
 main()
