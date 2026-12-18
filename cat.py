@@ -1,3 +1,14 @@
-students = ["visith", "visal", "vimean"]
-print(students[0])
-print(len(students))
+def main():
+    number = get_number()
+    meow(number)
+
+def get_number():
+    while True:
+        n = int(input("What'n n? "))
+        if n > 0:
+            break
+    return n 
+def meow(n):
+    for _ in range(n):
+        print("meow")
+main()
