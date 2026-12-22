@@ -14,10 +14,10 @@ def is_valid(s):
     for i in range(len(s)):
         if s[i].isdigit():
             if s[i] == "0":
-                return False 
+                return False
             if not s[i:].isdigit():
-                return False 
-            break 
+                return False
+            break
     return True
         
 
