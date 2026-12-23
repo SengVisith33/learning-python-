@@ -22,4 +22,4 @@ fruits = {
     "watermelon": 80,
 }
 if item in fruits:
-    print("Calories: ", fruits[item])
+    print("Calories:", fruits[item])
